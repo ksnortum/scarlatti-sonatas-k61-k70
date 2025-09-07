@@ -1,6 +1,6 @@
-# scarlatti-sonatas-k51-k60
+# scarlatti-sonatas-k61-k70
 
-[LilyPond](https://lilypond.org/) engraving source files used to create Scarlatti's sonatas (and a fugue) K51 through K60.
+[LilyPond](https://lilypond.org/) engraving source files used to create Scarlatti's sonatas K61 through K70.
 
 ## Creating the PDF and MIDI files
 
@@ -8,13 +8,13 @@
 
 PDF and MIDI files can be created by compiling an `ly` file with LilyPond, that is, for instance, issuing the following command (assuming you have `lilypond` in your PATH variable):
 
-        lilypond sonata-k51.ly
+        lilypond sonata-k61.ly
 
 To create a smaller PDF, try:
 
-        lilypond -dno-point-and-click sonata-k51.ly
+        lilypond -dno-point-and-click sonata-k61.ly
 
-You may also [download the latest release](https://github.com/ksnortum/scarlatti-sonatas-k51-k60/releases/latest) to get the compiled PDF and MIDI files.
+You may also [download the latest release](https://github.com/ksnortum/scarlatti-sonatas-k61-k70/releases/latest) to get the compiled PDF and MIDI files.
 
 ### Two-sided printing
 
